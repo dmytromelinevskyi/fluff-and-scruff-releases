@@ -2,9 +2,9 @@
 
 **🇺🇦 Українська** · [🇬🇧 English](#-english)
 
-[![Пухлик і Бухлик](https://dmytromelinevskyi.github.io/fluff-and-scruff/assets/og-uk.jpg)](https://dmytromelinevskyi.github.io/fluff-and-scruff/)
+[![Пухлик і Бухлик](https://fluffandscruff.app/assets/og-uk.jpg)](https://fluffandscruff.app/)
 
-Безкоштовна програма для Мака, яка живе у вирізі екрана. Подивитись на все в русі: **[сайт Пухлика](https://dmytromelinevskyi.github.io/fluff-and-scruff/)**.
+Безкоштовна програма для Мака, яка живе у вирізі екрана. Подивитись на все в русі: **[сайт Пухлика](https://fluffandscruff.app/)**.
 
 - **Україна:** графік світла за адресою з попередженням за пів години, тривоги, курси банків.
 - **Вікна:** ⌘Tab із самими вікнами, вікна програми над Доком, посилання в потрібний браузер.
@@ -47,9 +47,9 @@ curl -fsSL https://raw.githubusercontent.com/dmytromelinevskyi/fluff-and-scruff-
 
 ## 🇬🇧 English
 
-[![Fluff & Scruff](https://dmytromelinevskyi.github.io/fluff-and-scruff/assets/og-en.jpg)](https://dmytromelinevskyi.github.io/fluff-and-scruff/en.html)
+[![Fluff & Scruff](https://fluffandscruff.app/assets/og-en.jpg)](https://fluffandscruff.app/en.html)
 
-A free app that lives in your Mac's notch. See it all move on **[Fluff's website](https://dmytromelinevskyi.github.io/fluff-and-scruff/en.html)**.
+A free app that lives in your Mac's notch. See it all move on **[Fluff's website](https://fluffandscruff.app/en.html)**.
 
 - **Windows:** ⌘Tab with the windows themselves, an app's windows over the Dock, links in the right browser.
 - **Clipboard and screenshots:** the last forty copies, arrows and blur on a screenshot, text from a picture.
